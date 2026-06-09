@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav a {
+    margin-right: 10px;
+}
+
+nav a:hover {
+    background-color: lightgray;
+}
+
+footer img {
+    border-radius: 50%;
+}
+
+.pregunta {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+
+.resposta-correcta {
+    background-color: lightgreen;
+}
+
+.resposta-incorrecta {
+    background-color: lightcoral;
+}
+
+input:invalid, .invalid {
+    border: 2px solid red;
+}

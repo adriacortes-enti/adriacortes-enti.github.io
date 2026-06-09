@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contacte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>La meva pàgina web</h1>
+        <nav>
+            <a href="index.html">Presentació</a>
+            <a href="hobbies.html">Aficions</a>
+            <a href="trivial.html">Joc</a>
+            <a href="contact.html">Contacte</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contacte</h2>
+            <form>
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Correu:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefon">Telèfon:</label>
+                <input type="tel" id="telefon" name="telefon">
+
+                <label for="data">Data:</label>
+                <input type="date" id="data" name="data">
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Adrià Cortés Lon</p>
+        <a href="https://github.com/adriacortes-enti" target="_blank">
+            <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="40">
+        </a>
+    </footer>
+
+    <script>
+        const nom = document.querySelector("#nom");
+        const email = document.querySelector("#email");
+
+        nom.addEventListener("input", function() {
+            if (nom.value.length < 2) {
+                nom.classList.add("invalid");
+            } else {
+                nom.classList.remove("invalid");
+            }
+        });
+
+        email.addEventListener("input", function() {
+            if (email.validity.valid) {
+                email.classList.remove("invalid");
+            } else {
+                email.classList.add("invalid");
+            }
+        });
+    </script>
+</body>
+</html>

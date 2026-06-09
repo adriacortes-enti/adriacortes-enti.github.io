@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Joc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>La meva pàgina web</h1>
+        <nav>
+            <a href="index.html">Presentació</a>
+            <a href="hobbies.html">Aficions</a>
+            <a href="trivial.html">Joc</a>
+            <a href="contact.html">Contacte</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pregunta">
+            <h2>Pregunta 1</h2>
+            <p>Quin llenguatge s'utilitza per crear l'estructura d'una pàgina web?</p>
+            <button class="resposta" data-valor="incorrecte">CSS</button>
+            <button class="resposta" data-valor="correcte">HTML</button>
+            <button class="resposta" data-valor="incorrecte">JavaScript</button>
+            <button class="resposta" data-valor="incorrecte">Python</button>
+        </section>
+
+        <section class="pregunta">
+            <h2>Pregunta 2</h2>
+            <p>Quina etiqueta serveix per crear un enllaç?</p>
+            <button class="resposta" data-valor="incorrecte">&lt;p&gt;</button>
+            <button class="resposta" data-valor="incorrecte">&lt;img&gt;</button>
+            <button class="resposta" data-valor="correcte">&lt;a&gt;</button>
+            <button class="resposta" data-valor="incorrecte">&lt;h1&gt;</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Adrià Cortés Lon</p>
+        <a href="https://github.com/adriacortes-enti" target="_blank">
+            <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="40">
+        </a>
+    </footer>
+
+    <script>
+        const respostes = document.querySelectorAll(".resposta");
+
+        respostes.forEach(function(resposta) {
+            resposta.addEventListener("click", function() {
+                if (resposta.dataset.valor === "correcte") {
+                    resposta.classList.add("resposta-correcta");
+                } else {
+                    resposta.classList.add("resposta-incorrecta");
+                }
+            });
+        });
+    </script>
+</body>
+</html>
